@@ -1,0 +1,10 @@
+/var/log/wopi/wopiserver.log
+{
+  compress
+  daily
+  missingok
+  rotate 380
+  postrotate
+    systemctl reload-or-try-restart wopiserver
+  endscript
+}
